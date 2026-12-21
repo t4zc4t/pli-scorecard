@@ -1,0 +1,11 @@
+item,value,unit,note,source
+outlay_launch,197000,crore,14 sectors as announced (Rs 1.97 lakh crore),https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2039119
+outlay_now,191049,crore,approved outlay used in the 2026 review,https://www.niti.gov.in/sites/default/files/2026-11/Impact-Assessment-of-PLI-Schemes.pdf
+budget_promise_production,3000000,crore,Budget 2022-23 speech para 10: additional production of Rs 30 lakh crore during next 5 years,https://www.indiabudget.gov.in/doc/bspeech/bs202223.pdf
+budget_promise_jobs,6000000,people,Budget 2022-23 speech para 10: potential to create 60 lakh new jobs,https://www.indiabudget.gov.in/doc/bspeech/bs202223.pdf
+target_investment,315092,crore,full-tenure target across 14 schemes,https://www.niti.gov.in/sites/default/files/2026-11/Impact-Assessment-of-PLI-Schemes.pdf
+target_production,3537863,crore,full-tenure target across 14 schemes,https://www.niti.gov.in/sites/default/files/2026-11/Impact-Assessment-of-PLI-Schemes.pdf
+target_jobs,3018750,people,full-tenure target across 14 schemes,https://www.niti.gov.in/sites/default/files/2026-11/Impact-Assessment-of-PLI-Schemes.pdf
+tenure_months_total,996,months,sum of all 14 schemes' tenures,https://www.niti.gov.in/sites/default/files/2026-11/Impact-Assessment-of-PLI-Schemes.pdf
+tenure_months_done,578,months,completed by March 2026,https://www.niti.gov.in/sites/default/files/2026-11/Impact-Assessment-of-PLI-Schemes.pdf
+expected_investment_2023,365000,crore,expected investment of 733 approved applications (June 2023),https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1932051
